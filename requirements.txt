@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pydantic
+pytest
+sqlalchemy>=2.0
+passlib[bcrypt]
+bcrypt<4.1
+python-jose[cryptography]
+python-multipart
